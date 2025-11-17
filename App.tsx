@@ -14,6 +14,7 @@ function App() {
       </header>
       
       <main className="w-full max-w-2xl">
+        <h2 className="text-center uppercase py-4 font-semibold text-lg md:text-xl text-slate-200">Carica un file PDF o JPEG</h2>
         <ConverterPanel />
       </main>
 
