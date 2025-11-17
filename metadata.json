@@ -1,0 +1,5 @@
+{
+  "name": "Image Converter - JPEG & PDF",
+  "description": "A sleek and efficient web application to seamlessly convert images between JPEG and PDF formats. Upload your file, choose the conversion direction, and download the result in seconds.",
+  "requestFramePermissions": []
+}
